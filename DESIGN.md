@@ -4,7 +4,7 @@
 
 > A practical design standard derived from **Apple Human Interface Guidelines: The Apple Desktop Interface (1987)**.
 >
-> This document distills the source into project-level rules for designing human-computer interfaces. It is a design reference, not an official Apple specification and not a requirement to reproduce the 1987 interface literally.
+> This document distills the source into project-level rules for designing human-computer interfaces. It is written in our own words, is not affiliated with or endorsed by Apple Inc., and is a design reference, not an official Apple specification and not a requirement to reproduce the 1987 interface literally.
 
 ## 1. Purpose
 
@@ -19,7 +19,6 @@ Human interface design starts **before implementation**, not after the product h
 This document is based primarily on:
 
 - *Apple Human Interface Guidelines: The Apple Desktop Interface*, Apple Computer, Inc., copyright 1987.
-- The supplied Markdown transcription and PDF of the same work.
 
 The source organizes its guidance around philosophy, standard interface elements, implementation specifications, user testing, accessibility, color, sound, selection/editing, and internationalization.
 
@@ -790,7 +789,7 @@ Do not communicate a critical distinction using subtle color changes in tiny obj
 
 ## 22.4 Text and thin shapes
 
-The supplied 1987 guidance specifically warns against using light blue for text, thin lines, and small shapes because of legibility.
+The 1987 guidance specifically warns against using light blue for text, thin lines, and small shapes because of legibility.
 
 ## 22.5 Selection and highlighting
 
@@ -1109,7 +1108,7 @@ Before shipping a screen or interaction, verify:
 
 # 32. Historical vs. Modern Application
 
-The supplied Apple document is from **1987** and describes the Apple Desktop Interface of that period. Its principles remain useful as a design philosophy, but its platform-specific measurements, hardware assumptions, terminology, and controls should not be copied blindly into modern web, mobile, desktop, or embedded systems.
+The Apple document is from **1987** and describes the Apple Desktop Interface of that period. Its principles remain useful as a design philosophy, but its platform-specific measurements, hardware assumptions, terminology, and controls should not be copied blindly into modern web, mobile, desktop, or embedded systems.
 
 For contemporary products, preserve the underlying principles:
 
@@ -1151,4 +1150,3 @@ The goal is to make the user's interaction with the system **understandable, dir
 ## References
 
 - Apple Computer, Inc. *Apple Human Interface Guidelines: The Apple Desktop Interface*. 1987.
-- Supplied source files: `Apple Human Interface Guidelines 1987.md` and `Apple Human Interface Guidelines 1987.pdf`.
