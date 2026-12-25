@@ -16,7 +16,7 @@ Independent project. Not affiliated with, sponsored by, or endorsed by Apple Inc
 | [`CHEATSHEET.md`](./CHEATSHEET.md) | The principles, priorities and a review checklist in short form |
 | [`CONTRIBUTING.md`](./CONTRIBUTING.md) | How to suggest changes |
 
-`docs/` holds a scan of the 1987 book. It is copyright Apple and is not covered by this repository's licence.
+The original book is copyright Apple and is not included here.
 
 ## The ten principles
 
