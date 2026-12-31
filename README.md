@@ -8,6 +8,12 @@ Independent project. Not affiliated with, sponsored by, or endorsed by Apple Inc
 
 ![The opening sections of DESIGN.md](assets/previews/preview-1.png)
 
+## Preview
+
+| | | |
+|---|---|---|
+| <img src="assets/previews/preview-2.png" alt="Apple Design MD preview 2" /> | <img src="assets/previews/preview-3.png" alt="Apple Design MD preview 3" /> | <img src="assets/previews/preview-4.png" alt="Apple Design MD preview 4" /> |
+
 ## Files
 
 | File | What it is |
@@ -62,6 +68,20 @@ whether controls behave the same way in every state.
 **When principles conflict.** Follow the order in [section 33](./DESIGN.md#33-design-priority): task understanding, user control, consistency, clarity, simplicity, then aesthetic quality.
 
 The 1987 hardware details, such as monochrome screens and one-button mice, are not meant to be copied. [Section 32](./DESIGN.md#32-historical-vs-modern-application) explains how to adapt the ideas.
+
+## How it works
+
+This repository has no program to run. It works as shared text that people and AI assistants follow.
+
+1. `DESIGN.md` gives each rule a strength: MUST, SHOULD, MAY or AVOID. A reviewer can tell a broken rule from a preference.
+2. `CHEATSHEET.md` holds the same ideas in short form, for prompts and quick reviews.
+3. You add one of the files to your project and point a reviewer or an assistant at it. Findings can then name the section they come from.
+4. When two rules conflict, the priority order in section 33 decides.
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
 
 ## License
 
