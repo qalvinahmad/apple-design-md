@@ -66,3 +66,9 @@ The 1987 hardware details, such as monochrome screens and one-button mice, are n
 ## License
 
 `DESIGN.md`, `CHEATSHEET.md` and the other documents written for this repository are under the [MIT License](./LICENSE). The licence does not cover Apple's original book, which is copyright © 1987 Apple Computer, Inc. Apple and Macintosh are trademarks of Apple Inc.
+
+| | |
+|---|---|
+| ![](assets/previews/preview-5.png) | ![](assets/previews/preview-6.png) |
+
+[Watch the demo video](assets/demo.mp4)
